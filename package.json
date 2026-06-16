@@ -1,0 +1,22 @@
+{
+  "name": "excel-screenshot-extractor",
+  "version": "1.0.0",
+  "description": "从 Excel 截图中自动识别并提取表格数据，生成可编辑的 .xlsx 文件",
+  "author": "songpeili",
+  "license": "MIT",
+  "keywords": [
+    "excel",
+    "screenshot",
+    "ocr",
+    "table-extraction",
+    "openai-vision"
+  ],
+  "dependencies": {
+    "openpyxl": "^3.1.0",
+    "openai": "^1.0.0",
+    "pillow": "^10.0.0"
+  },
+  "scripts": {
+    "extract": "python scripts/extract_table.py"
+  }
+}
