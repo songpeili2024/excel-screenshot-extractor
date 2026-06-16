@@ -1,15 +1,25 @@
 {
   "name": "excel-screenshot-extractor",
   "version": "1.0.0",
-  "description": "从 Excel 截图中自动识别并提取表格数据，生成可编辑的 .xlsx 文件",
+  "description": "Turn any table screenshot into an editable Excel file using AI vision. Powered by OpenAI GPT-4o.",
   "author": "songpeili",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/songpeili2024/excel-screenshot-extractor.git"
+  },
+  "homepage": "https://github.com/songpeili2024/excel-screenshot-extractor",
   "keywords": [
     "excel",
     "screenshot",
     "ocr",
     "table-extraction",
-    "openai-vision"
+    "openai-vision",
+    "gpt-4o",
+    "xlsx",
+    "image-to-excel",
+    "screenshot-to-excel",
+    "vision-api"
   ],
   "dependencies": {
     "openpyxl": "^3.1.0",
